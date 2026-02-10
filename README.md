@@ -22,5 +22,3 @@ Correlational analysis comparing two signals of reasoning faithfulness in LLM ch
 ```bash
 uv sync
 ```
-
-Requires a CUDA GPU. Uses `google/gemma-2-2b-it` for hidden state extraction and generation.
